@@ -15,7 +15,7 @@ Sign ata if ud like | int idc u can do whateva
 not really into jojos anymore, i still interact with the fandom though !
 <3 keicho nijimura, kira yoshikage, wekapipo..
 
-current things i Love are umamusume and muse (band). beginning of a new era is my favorite thing ever.
+current things i Love are umamusume and muse (band). beginning of a new era is my favorite thing ever. i'm also rereading warriors So <3 meow
 
 im nice unless you are not nice to me first and I do not like any sort of drama so do not try to include me in anything im not apart of. thank u!
 

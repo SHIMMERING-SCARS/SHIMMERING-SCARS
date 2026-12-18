@@ -3,7 +3,7 @@
 
 ![](https://komarev.com/ghpvc/?username=WOLSTENDOM)
 
-saw muse 8/10/26! <3 mapleshade lover
+saw muse 8/10/26! <3 mapleshade lover. I am very nice, please speak to me ^_^
 
 chris wolstenholme #2 fan. Girl with many styles
 
@@ -16,8 +16,6 @@ not really into jojos anymore, i still interact with the fandom though !
 <3 keicho nijimura, kira yoshikage, wekapipo..
 
 current things i Love are umamusume and muse (band). beginning of a new era is my favorite thing ever. i'm also rereading warriors So <3 meow
-
-im nice unless you are not nice to me first and ! I do not like any sort of drama so do not try to include me in anything im not apart of. ! thank u!
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
